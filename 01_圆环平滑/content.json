@@ -1,0 +1,97 @@
+{
+  "number": 1,
+  "id": "ppt-ring-morph",
+  "name": "圆环平滑",
+  "title": "环游山海",
+  "english": "THE LONG WAY HOME",
+  "mode": "ring",
+  "accent": "D9C396",
+  "images": [
+    "assets/lake.jpg",
+    "assets/alpine.jpg",
+    "assets/valley.jpg",
+    "assets/coast.jpg",
+    "assets/forest.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "出发，是为了重新看见",
+      "body": "十二段风景，一条连接人与自然的观察路线。让视线越过地平线，让脚步回到真实的土地。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "路线与节奏",
+      "body": "从湖岸走向山脊，再穿过森林抵达海边。每一站留出观察、记录与回望的时间。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "湖岸的第一束光",
+      "body": "清晨的湖面收起风声。沿岸慢行，寻找水面、岸线与山影之间的平衡。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "向山而行",
+      "body": "山路让距离变得具体。把大目标拆成下一段坡道，稳住呼吸，也稳住自己的节奏。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "穿过绿色的回廊",
+      "body": "林下的光并不均匀。停下来观察树冠、苔藓和落叶，细小变化构成完整的风景。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "在海边学会留白",
+      "body": "潮水一次次改写沙滩。把画面中的主角交给海，让留白承担情绪。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "光线观察笔记",
+      "body": "逆光看轮廓，侧光看肌理，阴天看颜色。先判断光的方向，再决定站在哪里。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "一次轻量记录",
+      "body": "用一张远景交代环境，一张中景讲述关系，一张细节保存触感。三张照片组成一段完整记忆。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "让旅行更轻",
+      "body": "只带真正会用到的装备。把负重留给必需品，把注意力留给途中遇到的人与景。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "与自然保持距离",
+      "body": "沿现有步道前行，带走自己的垃圾。安静观察，不把接近当作拥有。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "把风景带回生活",
+      "body": "将沿途的颜色、声音和节奏写进日常。旅行的价值，在回家以后继续发生。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "下一程，仍然向前",
+      "body": "路途没有唯一答案。愿我们始终保有出发的勇气，也保有停下来观看的耐心。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "既有教程插件",
+    "id": "ppt-ring-morph"
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

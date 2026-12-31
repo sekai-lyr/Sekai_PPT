@@ -1,0 +1,100 @@
+{
+  "number": 15,
+  "id": "ppt-curved-carousel",
+  "name": "弧幕轮播",
+  "title": "青春在场",
+  "english": "MOMENTS WE SHARE",
+  "mode": "carousel",
+  "accent": "B84236",
+  "images": [
+    "assets/hackathon.jpg",
+    "assets/team.jpg",
+    "assets/lab.jpg",
+    "assets/seminar.jpg",
+    "assets/collaboration.jpg",
+    "assets/campus.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "青春在场",
+      "body": "一份校园活动视觉纪念册。照片在弧形画廊中流动，把共同经历连成一段故事。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "这一段共同的时间",
+      "body": "从筹备到相聚，从尝试到完成。活动不仅留下照片，也建立人与人的联系。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "准备：从一个想法开始",
+      "body": "确定主题，倾听参与者的期待。把想法转化为清楚的目标与可执行的计划。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "分工：让每个人找到位置",
+      "body": "按兴趣与能力安排任务，说明交接方式。清晰分工，让参与更加从容。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "开场：让陌生变得熟悉",
+      "body": "用简短介绍和轻松互动建立联系。让第一次参与的人也能找到自然的入口。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "协作：一起解决问题",
+      "body": "在讨论中倾听不同意见，在实践中检验方案。共同完成的过程，往往比结果更难忘。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "挑战：允许尝试与失误",
+      "body": "给探索留出空间，也提供必要支持。一次安全的尝试，可能成为新的兴趣起点。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "分享：把经验交给彼此",
+      "body": "展示过程、说明选择、回应提问。分享让个人收获成为团队可以使用的经验。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "现场之外的工作",
+      "body": "整理资料、归还物品、记录费用与反馈。认真收尾，是对所有参与者的尊重。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "我们学到了什么",
+      "body": "复盘有效安排与需要调整的环节。把具体经验留下，让下一次活动更顺畅。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "相册里的共同记忆",
+      "body": "选择能讲述过程的照片，保留人物与场景的联系。征得同意后再分享可识别的个人影像。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "下一次，仍与你同场",
+      "body": "感谢每一个认真参与的人。愿我们继续把普通的日子，变成值得记住的共同经历。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "活动图片轮播",
+    "short_url": "https://v.douyin.com/rkdg8GQCCbQ/",
+    "id": "7688540193686961280",
+    "html_size": 32453
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

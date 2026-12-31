@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\12_层次镂空\\金色山谷_层次镂空.pptx",
+  "effect": "layers",
+  "content_pages": 12,
+  "slides": 12,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": true,
+  "opening_resolution": "1920x1080",
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "b9d0a1bcca162af6fef3c6b3273c5343db5808e505bfc1df02dd7d5d1021f681"
+}

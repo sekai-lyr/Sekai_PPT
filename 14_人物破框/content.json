@@ -1,0 +1,97 @@
+{
+  "number": 14,
+  "id": "ppt-portrait-diagonal",
+  "name": "人物破框",
+  "title": "造梦的人",
+  "english": "THE PEOPLE WHO BUILD",
+  "mode": "diagonal",
+  "accent": "BE4D39",
+  "images": [
+    "assets/code.jpg",
+    "assets/earth.jpg",
+    "assets/alpine.jpg"
+  ],
+  "hero": "assets/student-online.png",
+  "slides": [
+    {
+      "title": "造梦的人",
+      "body": "原创虚构创作者专访。人物越过斜向边界，讲述从想法走向作品的过程。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "作品背后的人",
+      "body": "每件作品都来自判断、练习与协作。看见结果，也看见结果背后的具体劳动。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "林澈：保持好奇",
+      "body": "她把问题写在随身的笔记里。一个值得追问的小疑问，常常成为新作品的起点。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "从观察到命题",
+      "body": "先描述看到的事实，再提出自己的理解。清楚的命题，让创作拥有方向。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "周岚：把复杂理顺",
+      "body": "她擅长将复杂任务拆成连续步骤。清晰的结构，为团队释放更多创造空间。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "让流程服务创作",
+      "body": "明确输入、过程与交付，减少反复确认。把精力留给真正需要判断的地方。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "顾遥：让故事被看见",
+      "body": "她关注人与环境之间的关系。用准确的视觉选择，让故事自然出现。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "表达需要取舍",
+      "body": "保留关键细节，删去无关装饰。让每个画面都承担明确的信息与情绪。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "一次共同完成的工作",
+      "body": "从各自的草稿出发，经过讨论形成共同方向。协作让不同视角彼此补充。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "面对不完美的时刻",
+      "body": "承认问题，定位原因，尝试修正。作品的成熟，来自愿意持续改进。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "下一件作品",
+      "body": "选择一个真实问题，设定可完成的范围，保存过程与反馈。让经验在下一次实践中继续生长。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "把热爱做成作品",
+      "body": "愿每一份认真投入，都能留下清晰的痕迹。向那些持续创造的人致意。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "高级人物展示",
+    "short_url": "https://v.douyin.com/3KVZaPopZdo/",
+    "id": "7676662175171113913",
+    "html_size": 32523
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

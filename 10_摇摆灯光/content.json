@@ -1,0 +1,97 @@
+{
+  "number": 10,
+  "id": "ppt-swing-light",
+  "name": "摇摆灯光",
+  "title": "让想法发光",
+  "english": "IDEAS INTO LIGHT",
+  "mode": "light",
+  "accent": "D9C49A",
+  "images": [
+    "assets/stars.jpg",
+    "assets/earth.jpg",
+    "assets/code.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "让想法发光",
+      "body": "一份创意发布会示例提案。以摇摆的灯光揭开主题，再把焦点交给内容本身。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "光照见了什么",
+      "body": "真正值得展示的，是一个清楚的问题与一个有效的回答。视觉负责吸引，内容负责留下。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "从模糊到清楚",
+      "body": "把宽泛的想法收束成一句话：为谁，在什么场景，解决什么困难。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "给创意一个支点",
+      "body": "找到最重要的使用场景。围绕一个具体时刻展开设计，比堆积功能更容易形成力量。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "提出不同的可能",
+      "body": "先并列几种方向，再比较成本、收益与体验。不要过早被第一个方案锁定。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "选择一个值得验证的方向",
+      "body": "依据真实需求与现有资源做选择。清楚说明取舍，让团队理解为什么这样推进。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "制作可触摸的原型",
+      "body": "让核心想法成为可观看、可操作的东西。原型的任务是回答问题，而非伪装成成品。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "让反馈进入设计",
+      "body": "记录使用中的停顿、误解和惊喜。用具体行为修正方案，而不是只收集抽象偏好。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "将复杂收束为简单",
+      "body": "删除不能服务目标的装饰与步骤。简单不是信息少，而是每个元素都有明确职责。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "准备一次清晰发布",
+      "body": "按问题、方案、证据与下一步组织讲述。让观众知道发生了什么，也知道为何值得关注。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "把焦点交给行动",
+      "body": "发布之后，明确负责人、计划与反馈入口。真正的开始，发生在掌声之后。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "下一束光，由你点亮",
+      "body": "愿每个认真思考的想法，都有机会走进真实世界。让创意成为可以被使用的价值。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "摇摆灯光",
+    "short_url": "https://v.douyin.com/9i6XnsEvk1M/",
+    "id": "7681524333356780841",
+    "html_size": 32523
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "plugin": "ppt-ring-morph",
+    "version": "0.5.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-ring-morph@ppt-tutorials\",\n  \"name\": \"ppt-ring-morph\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.5.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-ring-morph\\\\0.5.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-ring-zoom",
+    "version": "0.3.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-ring-zoom@ppt-tutorials\",\n  \"name\": \"ppt-ring-zoom\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.3.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-ring-zoom\\\\0.3.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-petal-cover",
+    "version": "0.2.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-petal-cover@ppt-tutorials\",\n  \"name\": \"ppt-petal-cover\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.2.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-petal-cover\\\\0.2.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-thanks-flower",
+    "version": "0.2.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-thanks-flower@ppt-tutorials\",\n  \"name\": \"ppt-thanks-flower\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.2.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-thanks-flower\\\\0.2.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-split-reveal",
+    "version": "0.2.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-split-reveal@ppt-tutorials\",\n  \"name\": \"ppt-split-reveal\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.2.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-split-reveal\\\\0.2.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-diamond-prism",
+    "version": "0.2.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-diamond-prism@ppt-tutorials\",\n  \"name\": \"ppt-diamond-prism\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.2.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-diamond-prism\\\\0.2.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-portrait-stage",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-portrait-stage@ppt-tutorials\",\n  \"name\": \"ppt-portrait-stage\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-portrait-stage\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-wheel-report",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-wheel-report@ppt-tutorials\",\n  \"name\": \"ppt-wheel-report\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-wheel-report\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-radiant-journey",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-radiant-journey@ppt-tutorials\",\n  \"name\": \"ppt-radiant-journey\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-radiant-journey\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-swing-light",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-swing-light@ppt-tutorials\",\n  \"name\": \"ppt-swing-light\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-swing-light\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-curve-cutout",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-curve-cutout@ppt-tutorials\",\n  \"name\": \"ppt-curve-cutout\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-curve-cutout\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-layer-cutout",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-layer-cutout@ppt-tutorials\",\n  \"name\": \"ppt-layer-cutout\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-layer-cutout\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-triangle-aperture",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-triangle-aperture@ppt-tutorials\",\n  \"name\": \"ppt-triangle-aperture\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-triangle-aperture\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-portrait-diagonal",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-portrait-diagonal@ppt-tutorials\",\n  \"name\": \"ppt-portrait-diagonal\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-portrait-diagonal\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-curved-carousel",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-curved-carousel@ppt-tutorials\",\n  \"name\": \"ppt-curved-carousel\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-curved-carousel\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-stepped-gradient",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-stepped-gradient@ppt-tutorials\",\n  \"name\": \"ppt-stepped-gradient\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-stepped-gradient\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "plugin": "ppt-comic-campaign",
+    "version": "0.1.0",
+    "exit_code": 0,
+    "stdout": "{\n  \"pluginId\": \"ppt-comic-campaign@ppt-tutorials\",\n  \"name\": \"ppt-comic-campaign\",\n  \"marketplaceName\": \"ppt-tutorials\",\n  \"version\": \"0.1.0\",\n  \"installedPath\": \"C:\\\\Users\\\\administration\\\\.codex\\\\plugins\\\\cache\\\\ppt-tutorials\\\\ppt-comic-campaign\\\\0.1.0\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n",
+    "stderr": ""
+  }
+]

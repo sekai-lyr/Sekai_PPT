@@ -1,0 +1,23 @@
+{
+  "effect": "gradient",
+  "video": "F:\\Sekai_PPT\\DY_Motion_Library\\16_层级渐变\\预览.mp4",
+  "sample_seconds": [
+    5.8,
+    6.25,
+    6.65,
+    7.3
+  ],
+  "mean_rgb_frame_changes": [
+    16.292929044495885,
+    23.58247701260288,
+    12.47492460776749
+  ],
+  "frames_extracted": true,
+  "human_visual_reviewed": false,
+  "content_pages": 12,
+  "total_slides": 12,
+  "agent_visual_reviewed": true,
+  "review_scope": "PowerPoint 实播关键帧与版式截图抽查；不等同每帧人工评审",
+  "reviewer": "Codex",
+  "pptx_sha256": "430131d5e6b8473c6193980b44c80e4b70ae2c185d3804a1be5cb3d9607d43f2"
+}

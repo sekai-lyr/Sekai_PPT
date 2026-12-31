@@ -1,0 +1,95 @@
+{
+  "number": 3,
+  "id": "ppt-petal-cover",
+  "name": "泪滴镂空",
+  "title": "森屿之间",
+  "english": "FOREST NOTES",
+  "mode": "petal",
+  "accent": "7B8E60",
+  "images": [
+    "assets/forest.jpg",
+    "assets/woodland.jpg",
+    "assets/valley.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "森屿之间",
+      "body": "一册关于森林气息、植物形态与日常观察的视觉手记。以四瓣窗口收集自然的细节。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "自然观察的四个窗口",
+      "body": "光线、结构、色彩、时间。把复杂的景观拆成四种容易开始的观察方式。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "光落下的地方",
+      "body": "树冠筛过阳光，地面留下移动的亮斑。记录同一个位置在不同时间的变化。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "叶片的结构",
+      "body": "从叶脉走向枝干，再看到整棵树。局部形态往往藏着理解整体的线索。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "绿色并非一种颜色",
+      "body": "嫩叶偏黄，背阴处偏蓝，老叶带着灰。用相邻色而不是单一绿色描述森林。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "雨后的质感",
+      "body": "水滴改变叶片的反光，也让树皮变得深沉。近距离记录，但不打扰植物生长。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "一平方米的世界",
+      "body": "选择一小块地面，观察石头、苔藓与落叶。限制范围，反而能让注意力更细致。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "从形态到设计",
+      "body": "把叶片的弧线转化为版面节奏，把树干的方向转化为阅读路径。模仿关系，而非堆砌装饰。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "建立观察卡片",
+      "body": "每张卡只记录一个发现：形态描述、时间条件和一张照片。让记录能够持续。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "一周的自然练习",
+      "body": "第一天寻找光，第二天记录纹理，随后观察色彩与空间。最后一天整理最有感受的发现。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "把森林放进日常",
+      "body": "在窗边观察一株植物，也能建立与自然的联系。持续关注，比偶尔远行更容易留下改变。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "愿心中常有绿意",
+      "body": "把呼吸放慢，把视线放低。那些安静生长的事物，值得我们认真看见。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "既有教程插件",
+    "id": "ppt-petal-cover"
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

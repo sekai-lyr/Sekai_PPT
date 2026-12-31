@@ -1,0 +1,97 @@
+{
+  "number": 8,
+  "id": "ppt-wheel-report",
+  "name": "轮盘汇报",
+  "title": "文明的回声",
+  "english": "CIRCLES OF CIVILIZATION",
+  "mode": "wheel",
+  "accent": "CAB58D",
+  "images": [
+    "assets/castle.jpg",
+    "assets/fortress.jpg",
+    "assets/dunes.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "文明的回声",
+      "body": "一场关于城市、交流与记忆的视觉讲述。以转动的轮盘串联五个观察维度。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "五个观察维度",
+      "body": "地理环境、资源组织、交流网络、公共空间、文化记忆。用不同视角理解同一座城市。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "地理：城市为何在这里",
+      "body": "水源、地形与交通共同影响聚落的位置。先看自然条件，再理解空间选择。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "地理：边界与连接",
+      "body": "山脉形成阻隔，河流提供通道。城市的发展常常发生在边界与连接相遇之处。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "资源：从生存到组织",
+      "body": "储存、分配与交换，让资源成为社会关系的一部分。观察谁生产，也观察如何协作。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "资源：系统之间的联系",
+      "body": "食物、能源与材料相互依赖。理解一座城市，需要把分散的系统放在一起看。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "交流：道路上的故事",
+      "body": "道路运送物品，也传递技艺和观念。交流让地方经验不断被重新组合。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "交流：相遇带来的变化",
+      "body": "不同文化相遇时，既有延续也有调整。关注具体的变化，避免把历史简化成单一叙事。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "空间：共同生活的场所",
+      "body": "街道、广场与市场承载日常互动。公共空间的尺度，影响人与人的相遇方式。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "空间：一座城市的节奏",
+      "body": "清晨的市场、午后的街道、夜晚的灯火。时间让同一处空间拥有不同面貌。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "记忆：留下什么",
+      "body": "建筑、物件与口述记录保存不同层面的记忆。多种证据相互补充，才能形成更完整的理解。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "让过去照见未来",
+      "body": "理解文明，不是只看宏大的成就。也是看见普通人如何组织生活、面对变化、创造联系。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "轮盘小组汇报",
+    "short_url": "https://v.douyin.com/I7U6MAILRDA/",
+    "id": "7697585056491130163",
+    "html_size": 32523
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

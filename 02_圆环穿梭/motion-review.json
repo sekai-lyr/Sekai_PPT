@@ -1,0 +1,23 @@
+{
+  "effect": "portal",
+  "video": "F:\\Sekai_PPT\\DY_Motion_Library\\02_圆环穿梭\\预览.mp4",
+  "sample_seconds": [
+    5.8,
+    6.25,
+    6.65,
+    7.3
+  ],
+  "mean_rgb_frame_changes": [
+    77.00900704089507,
+    63.11124115869342,
+    20.988483153292183
+  ],
+  "frames_extracted": true,
+  "human_visual_reviewed": false,
+  "content_pages": 12,
+  "total_slides": 13,
+  "agent_visual_reviewed": true,
+  "review_scope": "PowerPoint 实播关键帧与版式截图抽查；不等同每帧人工评审",
+  "reviewer": "Codex",
+  "pptx_sha256": "3c80d5644e30a6e2a0e5bf7f0c0985bbad2c3590b2bd229374e1aef40d5bc1c8"
+}

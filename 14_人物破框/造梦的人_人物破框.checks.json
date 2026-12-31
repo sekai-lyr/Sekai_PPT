@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\14_人物破框\\造梦的人_人物破框.pptx",
+  "effect": "diagonal",
+  "content_pages": 12,
+  "slides": 12,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": false,
+  "opening_resolution": null,
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "93fec86dcf56b441e195b74c188882829f856d3e2a4ff2a5599dc9dfb6e8f3a3"
+}

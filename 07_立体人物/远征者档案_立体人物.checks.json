@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\07_立体人物\\远征者档案_立体人物.pptx",
+  "effect": "portrait",
+  "content_pages": 12,
+  "slides": 16,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": false,
+  "opening_resolution": null,
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "ad5b5ce41899d82e9e0c23d3f5224fab292f31d73fb899592ad46b88609fd1e7"
+}

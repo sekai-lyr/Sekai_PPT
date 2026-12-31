@@ -1,0 +1,97 @@
+{
+  "number": 17,
+  "id": "ppt-comic-campaign",
+  "name": "漫画竞选",
+  "title": "把热爱变成行动",
+  "english": "MAKE YOUR NEXT MOVE",
+  "mode": "comic",
+  "accent": "E3333F",
+  "images": [
+    "assets/code.jpg",
+    "assets/campus.jpg",
+    "assets/team.jpg"
+  ],
+  "hero": "assets/student-online.png",
+  "slides": [
+    {
+      "title": "把热爱变成行动",
+      "body": "虚构候选人林澈的校园服务竞选示例。以黑白红漫画视觉表达清楚的主张与可执行的计划。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "我的主张",
+      "body": "为班级服务，为同学发声。把认真倾听、及时回应与持续行动放在同一条线上。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "关于我：愿意多走一步",
+      "body": "喜欢组织协作，也愿意处理细节。遇到问题时，先找清原因，再推进解决。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "我的工作方式",
+      "body": "把任务写清楚，把时间说具体，把进展及时同步。让合作减少猜测，增加确定性。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "为什么参与竞选",
+      "body": "希望让共同生活更便利，让不同声音被听见。职责意味着投入时间，也意味着承担结果。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "计划一：信息清楚",
+      "body": "整理关键通知，建立简洁索引。重要事项说明时间、地点与需要完成的动作。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "计划二：学习互助",
+      "body": "征集分享主题，组织小范围交流。让同学之间的经验能够被找到、被理解、被使用。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "计划三：活动共创",
+      "body": "公开收集建议，邀请同学参与策划。活动从共同兴趣出发，让参与感贯穿全过程。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "计划四：反馈有回应",
+      "body": "建立建议记录，定期同步处理状态。能解决的及时行动，暂时不能解决的说明原因。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "第一月行动",
+      "body": "完成一次需求收集，试行信息索引，组织一次经验分享。用小而明确的成果接受检验。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "我的承诺",
+      "body": "认真倾听，按时反馈，遇到问题不推诿。承诺应当具体，也应当能够被同学监督。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "这一票，投给行动",
+      "body": "感谢你的倾听。愿我们一起把期待变成现实，把普通的校园生活变得更有温度。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "副班长竞选",
+    "short_url": "https://v.douyin.com/Z6a5kfnBw84/",
+    "id": "7687156536543563042",
+    "html_size": 32453
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

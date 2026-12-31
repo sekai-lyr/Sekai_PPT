@@ -1,0 +1,23 @@
+{
+  "effect": "curve",
+  "video": "F:\\Sekai_PPT\\DY_Motion_Library\\11_曲幕镂空\\预览.mp4",
+  "sample_seconds": [
+    0.15,
+    1.5,
+    3.0,
+    5.65
+  ],
+  "mean_rgb_frame_changes": [
+    5.099733153292181,
+    7.086552694187243,
+    3.1877353395061725
+  ],
+  "frames_extracted": true,
+  "human_visual_reviewed": false,
+  "content_pages": 12,
+  "total_slides": 12,
+  "agent_visual_reviewed": true,
+  "review_scope": "PowerPoint 实播关键帧与版式截图抽查；不等同每帧人工评审",
+  "reviewer": "Codex",
+  "pptx_sha256": "7996ce19c0e4e9e5ec03befcdcf8fbd55057caf7366c7d811a5440079e958a11"
+}

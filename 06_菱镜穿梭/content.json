@@ -1,0 +1,95 @@
+{
+  "number": 6,
+  "id": "ppt-diamond-prism",
+  "name": "菱镜穿梭",
+  "title": "向光生长",
+  "english": "DESIGN YOUR PATH",
+  "mode": "diamond",
+  "accent": "D6C898",
+  "images": [
+    "assets/valley.jpg",
+    "assets/alpine.jpg",
+    "assets/lake.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "向光生长",
+      "body": "一份示例职业成长计划。通过自我认知、环境观察、方向选择和行动复盘，建立自己的路径。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "四个成长坐标",
+      "body": "认识自己，理解环境，选择方向，持续行动。坐标帮助定位，但不替代真实实践。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "我愿意投入什么",
+      "body": "观察哪些任务让自己保持专注。兴趣不是一句标签，而是愿意长期投入的具体活动。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "能力如何被看见",
+      "body": "用作品、过程记录和协作反馈描述能力。把抽象的自我评价转化为可以讨论的证据。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "理解工作的真实样子",
+      "body": "阅读岗位描述，也访问真实从业者。区分招聘语言与日常任务，建立更具体的认识。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "建立能力地图",
+      "body": "将目标工作拆成知识、工具与协作三类能力。找出已有基础，以及最值得补足的一项。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "形成阶段性方向",
+      "body": "选择一个可尝试的方向，而不是一次决定终身。通过项目与实践修正自己的判断。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "机会与挑战并存",
+      "body": "优势需要场景才能发挥，不足可以通过练习改善。定期更新判断，避免让标签限制选择。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "第一阶段：打好基础",
+      "body": "建立稳定的学习节奏，完成小型练习，并保存过程。让基础能力能够支持独立完成任务。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "第二阶段：完成作品",
+      "body": "选择真实问题，组织完整流程，形成可展示的结果。作品需要说明选择，也需要说明局限。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "第三阶段：持续复盘",
+      "body": "比较计划与实际进展，整理有效方法。用复盘推动下一轮行动，而不是停留在自我评价。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "走自己的路",
+      "body": "方向可以调整，行动不能缺席。让每一次认真完成，都成为下一段路的底气。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "既有教程插件",
+    "id": "ppt-diamond-prism"
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

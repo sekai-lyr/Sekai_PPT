@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\06_菱镜穿梭\\向光生长_菱镜穿梭.pptx",
+  "effect": "diamond",
+  "content_pages": 12,
+  "slides": 13,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": false,
+  "opening_resolution": null,
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "45f6f74943606e8dc9ca67d98a475404f019518e117f8f23f2c45fca4d861296"
+}

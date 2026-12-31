@@ -1,0 +1,23 @@
+{
+  "effect": "ring",
+  "video": "F:\\Sekai_PPT\\DY_Motion_Library\\01_圆环平滑\\预览.mp4",
+  "sample_seconds": [
+    5.8,
+    6.25,
+    6.65,
+    7.3
+  ],
+  "mean_rgb_frame_changes": [
+    14.291702192644033,
+    19.12127282664609,
+    12.556634355709877
+  ],
+  "frames_extracted": true,
+  "human_visual_reviewed": false,
+  "content_pages": 12,
+  "total_slides": 12,
+  "agent_visual_reviewed": true,
+  "review_scope": "PowerPoint 实播关键帧与版式截图抽查；不等同每帧人工评审",
+  "reviewer": "Codex",
+  "pptx_sha256": "4cc4ad74ab8fe4e83acf03b1bd9a5ec056557e16de173aa3dbc47be6f45a1ad2"
+}

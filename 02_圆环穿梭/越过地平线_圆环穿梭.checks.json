@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\02_圆环穿梭\\越过地平线_圆环穿梭.pptx",
+  "effect": "portal",
+  "content_pages": 12,
+  "slides": 13,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": false,
+  "opening_resolution": null,
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "3c80d5644e30a6e2a0e5bf7f0c0985bbad2c3590b2bd229374e1aef40d5bc1c8"
+}

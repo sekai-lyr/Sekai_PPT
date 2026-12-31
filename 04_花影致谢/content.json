@@ -1,0 +1,95 @@
+{
+  "number": 4,
+  "id": "ppt-thanks-flower",
+  "name": "花影致谢",
+  "title": "花开有时",
+  "english": "A SEASON OF GROWTH",
+  "mode": "flower",
+  "accent": "B97C85",
+  "images": [
+    "assets/blossoms.jpg",
+    "assets/forest.jpg",
+    "assets/lake.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "花开有时",
+      "body": "一份关于成长与陪伴的年度视觉回顾。用柔和的花影，记录值得感谢的瞬间。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "这一季的关键词",
+      "body": "开始、坚持、相遇、成长。回顾并非罗列经历，而是寻找经历之间的联系。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "开始：允许自己尝试",
+      "body": "第一次尝试不必完美。先完成一个小作品，再用真实反馈决定如何改进。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "坚持：建立日常节奏",
+      "body": "把重要的事放进固定的时间。可持续的节奏，比短暂的热情更能带来积累。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "相遇：听见不同声音",
+      "body": "在交流中保留好奇，认真理解对方的处境。好的合作始于愿意倾听。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "成长：看见微小进步",
+      "body": "从不会到能做，从完成到做好。把变化写下来，给努力留下可见的证据。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "值得保存的片段",
+      "body": "一次真诚的帮助、一段共同完成的工作、一场轻松的谈话。日常小事构成这一季的底色。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "从经历中学到什么",
+      "body": "先把事实讲清，再表达感受，最后提炼方法。让一次经历成为下一次行动的起点。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "下一季的三个愿望",
+      "body": "继续学习一项技能，完成一个长期项目，认真维护重要关系。愿望需要对应具体行动。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "让计划温柔而坚定",
+      "body": "给目标设置时间，也给变化留出空间。遇到停顿时调整路径，不轻易否定自己。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "把感谢说出来",
+      "body": "感谢愿意分享经验的人，感谢一路同行的人。具体的感谢，比笼统的赞美更有力量。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "感谢每一次同行",
+      "body": "花开有时，成长有迹。愿我们带着这一季的收获，继续走向更开阔的明天。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "既有教程插件",
+    "id": "ppt-thanks-flower"
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

@@ -1,0 +1,98 @@
+{
+  "number": 9,
+  "id": "ppt-radiant-journey",
+  "name": "山海逐光",
+  "title": "共赴新征程",
+  "english": "TOGETHER WE GO FURTHER",
+  "mode": "radiant",
+  "accent": "E2C566",
+  "images": [
+    "assets/valley.jpg",
+    "assets/aurora.jpg",
+    "assets/lake.jpg",
+    "assets/alpine.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "共赴新征程",
+      "body": "一份示例校园服务计划。以山海、光芒与圆环表达从个人行动走向共同成长。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "我们的共同愿景",
+      "body": "让信息更容易获得，让合作更容易发生，让每个人都能找到参与的入口。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "我的底色：认真倾听",
+      "body": "先收集真实的问题，再提出解决方案。服务的起点，是理解不同同学的处境。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "把需求整理清楚",
+      "body": "按紧急程度、影响范围和可执行性整理建议。公开处理进展，让反馈得到回应。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "计划一：学风共建",
+      "body": "组织小型经验分享，建立课程资料索引。让愿意分享的人与需要帮助的人更容易相遇。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "计划二：活动共创",
+      "body": "从兴趣征集开始，让同学参与主题选择与分工。活动的价值在于真实参与，而不仅是完成流程。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "计划三：信息互通",
+      "body": "建立简洁、固定的信息发布方式。关键事项说明时间、地点、负责人和需要采取的行动。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "计划四：困难互助",
+      "body": "尊重个人意愿，提供清楚的求助渠道。让支持具体、及时，也保留必要的边界。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "落地的方法",
+      "body": "每项计划指定负责人、时间点与可检查成果。小步实施，及时复盘，再扩大范围。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "沟通与反馈",
+      "body": "定期汇总进度，说明已完成、待处理与暂时无法解决的事项。透明沟通建立长期信任。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "第一月行动清单",
+      "body": "完成需求收集，试行一次分享活动，发布首份进度记录。用看得见的行动回应期待。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "一起走得更远",
+      "body": "山海之间，同行最珍贵。愿我们把共同的期待，变成一件件认真完成的小事。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "为爱发电",
+    "short_url": "https://v.douyin.com/D0_VBn2tTfE/",
+    "id": "7690267013939628105",
+    "html_size": 32453
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

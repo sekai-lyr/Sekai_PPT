@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\10_摇摆灯光\\让想法发光_摇摆灯光.pptx",
+  "effect": "light",
+  "content_pages": 12,
+  "slides": 12,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": true,
+  "opening_resolution": "1920x1080",
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "8255dbbf69658d5477576529be07a198ddfe44aa2b396fc95e699794e9375bd3"
+}

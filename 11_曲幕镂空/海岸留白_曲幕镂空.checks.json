@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\11_曲幕镂空\\海岸留白_曲幕镂空.pptx",
+  "effect": "curve",
+  "content_pages": 12,
+  "slides": 12,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": true,
+  "opening_resolution": "1920x1080",
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "7996ce19c0e4e9e5ec03befcdcf8fbd55057caf7366c7d811a5440079e958a11"
+}

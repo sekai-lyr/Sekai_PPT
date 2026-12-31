@@ -1,0 +1,97 @@
+{
+  "number": 11,
+  "id": "ppt-curve-cutout",
+  "name": "曲幕镂空",
+  "title": "海岸留白",
+  "english": "COASTAL SILENCE",
+  "mode": "curve",
+  "accent": "527D89",
+  "images": [
+    "assets/coast.jpg",
+    "assets/lake.jpg",
+    "assets/road.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "海岸留白",
+      "body": "一份沿海旅行的视觉策划。以曲线连接照片与留白，让景色和文字各有呼吸。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "沿着海岸阅读风景",
+      "body": "潮汐、岩石、风与聚落，构成海岸的不同章节。路线不是终点的集合，而是连续的体验。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "潮汐的时间",
+      "body": "出行前了解当地潮汐与通行条件。尊重海岸的变化，不为一张照片冒险。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "岩石的纹理",
+      "body": "观察风化留下的线条与裂隙。用近景记录质感，也用远景交代它所处的环境。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "风塑造的空间",
+      "body": "海风改变植物姿态，也改变人的行走节奏。把身体感受写进旅行记录。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "聚落与海的关系",
+      "body": "从码头、街道和市场观察当地生活。保持礼貌，让记录建立在尊重之上。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "摄影中的留白",
+      "body": "让天空或海面承担画面的安静部分。减少元素，突出真正想表达的关系。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "配色来自现场",
+      "body": "从沙色、海蓝与礁石灰中选择主色。让设计回应景色，而非覆盖景色。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "一日路线建议",
+      "body": "清晨观察光线，白天进入街巷，傍晚回到海边。给路途留出休息与临时发现的时间。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "记录一段声音",
+      "body": "海浪、风声与人的交谈，补充照片无法保存的部分。记录前尊重他人的意愿。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "把旅行整理成故事",
+      "body": "用一张开场照片、一组过程片段和一句回望连接全篇。保留个人观察，不必追求面面俱到。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "海在远处，也在心里",
+      "body": "愿每一次靠近海岸，都让我们重新学会安静、观察与等待。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "镂空封面",
+    "short_url": "https://v.douyin.com/FVfcpTOxyUE/",
+    "id": "7426205874848337187",
+    "html_size": 32453
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

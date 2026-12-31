@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\04_花影致谢\\花开有时_花影致谢.pptx",
+  "effect": "flower",
+  "content_pages": 12,
+  "slides": 12,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": true,
+  "opening_resolution": "1920x1080",
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "3032b4030b3425edebb1f48bc10001a7cca95c7a51e1465e12533e0424c304e6"
+}

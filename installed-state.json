@@ -1,0 +1,329 @@
+{
+  "installed": [
+    {
+      "pluginId": "ppt-ring-morph@ppt-tutorials",
+      "name": "ppt-ring-morph",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.5.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-ring-morph"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-ring-zoom@ppt-tutorials",
+      "name": "ppt-ring-zoom",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.3.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-ring-zoom"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-petal-cover@ppt-tutorials",
+      "name": "ppt-petal-cover",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.2.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-petal-cover"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-thanks-flower@ppt-tutorials",
+      "name": "ppt-thanks-flower",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.2.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-thanks-flower"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-split-reveal@ppt-tutorials",
+      "name": "ppt-split-reveal",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.2.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-split-reveal"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-diamond-prism@ppt-tutorials",
+      "name": "ppt-diamond-prism",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.2.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-diamond-prism"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-fan-unfold@ppt-tutorials",
+      "name": "ppt-fan-unfold",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-fan-unfold"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-portrait-stage@ppt-tutorials",
+      "name": "ppt-portrait-stage",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-portrait-stage"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-wheel-report@ppt-tutorials",
+      "name": "ppt-wheel-report",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-wheel-report"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-radiant-journey@ppt-tutorials",
+      "name": "ppt-radiant-journey",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-radiant-journey"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-swing-light@ppt-tutorials",
+      "name": "ppt-swing-light",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-swing-light"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-curve-cutout@ppt-tutorials",
+      "name": "ppt-curve-cutout",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-curve-cutout"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-layer-cutout@ppt-tutorials",
+      "name": "ppt-layer-cutout",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-layer-cutout"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-triangle-aperture@ppt-tutorials",
+      "name": "ppt-triangle-aperture",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-triangle-aperture"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-portrait-diagonal@ppt-tutorials",
+      "name": "ppt-portrait-diagonal",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-portrait-diagonal"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-curved-carousel@ppt-tutorials",
+      "name": "ppt-curved-carousel",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-curved-carousel"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-stepped-gradient@ppt-tutorials",
+      "name": "ppt-stepped-gradient",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-stepped-gradient"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    },
+    {
+      "pluginId": "ppt-comic-campaign@ppt-tutorials",
+      "name": "ppt-comic-campaign",
+      "marketplaceName": "ppt-tutorials",
+      "version": "0.1.0",
+      "installed": true,
+      "enabled": true,
+      "source": {
+        "source": "local",
+        "path": "C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph\\plugins\\ppt-comic-campaign"
+      },
+      "marketplaceSource": {
+        "sourceType": "local",
+        "source": "\\\\?\\C:\\Users\\administration\\Documents\\Codex\\2026-10-16\\new-chat\\outputs\\ppt-ring-morph"
+      },
+      "installPolicy": "AVAILABLE",
+      "authPolicy": "ON_INSTALL"
+    }
+  ],
+  "available": []
+}

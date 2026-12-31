@@ -1,0 +1,95 @@
+{
+  "number": 2,
+  "id": "ppt-ring-zoom",
+  "name": "圆环穿梭",
+  "title": "越过地平线",
+  "english": "BEYOND THE HORIZON",
+  "mode": "portal",
+  "accent": "A6D5D1",
+  "images": [
+    "assets/valley.jpg",
+    "assets/lake.jpg",
+    "assets/alpine.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "越过地平线",
+      "body": "一份关于探索、选择与行动的山野计划。由五个入口，走进同一场远行。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "五个探索入口",
+      "body": "观察环境、建立路线、组织协作、记录发现、回望成长。每个入口都通向一项可执行的行动。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "观察：先读懂现场",
+      "body": "出发前查看路线和天气，到达后重新判断现场。纸上的计划需要接受真实环境的检验。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "观察：寻找独特视角",
+      "body": "不急着拍下第一眼。向左走几步、降低视线、等待光线，常常就能发现新的关系。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "路线：留出弹性",
+      "body": "把主路线与备选路线同时写下。设置明确的折返点，让安全优先于完成清单。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "路线：节奏与体力",
+      "body": "以队伍最慢的节奏前进。将补给和休息分布在途中，而不是等到疲劳才停下。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "协作：让信息流动",
+      "body": "约定集合点、沟通方式和分工。遇到变化时先共享信息，再共同决定下一步。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "协作：各有所长",
+      "body": "有人观察细节，有人整理路线，有人记录故事。清晰分工让每个人都有参与感。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "记录：讲好一段经历",
+      "body": "按照起点、变化、选择和结果整理素材。让照片服务于故事，而不是用数量替代内容。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "记录：建立个人索引",
+      "body": "为照片添加日期、地点与一句观察。短小而准确的标注，让记忆能够再次被找到。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "回望：把经验变成方法",
+      "body": "复盘哪些准备有效，哪些判断需要调整。下次出发时，只保留真正有用的改进。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "世界很大，继续出发",
+      "body": "探索不是一次性的壮举，而是持续保持好奇的习惯。下一站，从一个小行动开始。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "既有教程插件",
+    "id": "ppt-ring-zoom"
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

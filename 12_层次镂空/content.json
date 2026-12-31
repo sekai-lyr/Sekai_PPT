@@ -1,0 +1,102 @@
+{
+  "number": 12,
+  "id": "ppt-layer-cutout",
+  "name": "层次镂空",
+  "title": "金色山谷",
+  "english": "GOLDEN VALLEY",
+  "mode": "layers",
+  "accent": "9A8E5C",
+  "images": [
+    "assets/valley.jpg",
+    "assets/mountain.jpg",
+    "assets/alpine.jpg",
+    "assets/forest.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "金色山谷",
+      "body": "一份自然景观观察册。多层曲线像地形的等高线，逐步打开山谷中的光。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "从远景到细节",
+      "body": "先看山脊的走势，再看坡面的植被，最后观察脚边的纹理。不同尺度共同构成景观。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "第一层：山的轮廓",
+      "body": "山脊线决定画面的方向。选择一个清晰的轮廓，让视线找到进入画面的路径。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "第二层：林的色彩",
+      "body": "不同树种、光照与季节，让绿色形成层次。用色彩关系表达距离。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "第三层：水的路径",
+      "body": "水流连接高处与低处。观察弯曲、汇合与反射，理解地形中的连续性。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "第四层：光的变化",
+      "body": "晨昏的低角度光线凸显起伏。等待一束光穿过云层，让平面的景色显出深度。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "阴影也是形状",
+      "body": "阴影帮助我们判断体积和方向。保留适当暗部，比一味提亮更能表现空间。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "建立景观剖面",
+      "body": "用简单线条标记近景、中景与远景。清楚的层次，比复杂的装饰更有解释力。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "一段安静的步行",
+      "body": "减少目标点，增加停留时间。把注意力分配给沿途的变化，而不是只等待终点。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "用设计保存感受",
+      "body": "选择少量颜色、统一边距和清晰文字。让版面重现现场的节奏，而非复制所有细节。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "观察之后的行动",
+      "body": "了解步道规则，减少对环境的影响。欣赏风景，也承担保护它的责任。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "山谷里，总有新的光",
+      "body": "保持耐心，等待变化。那些被认真看见的细节，会成为记忆中最清晰的部分。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "层次镂空A",
+    "short_url": "https://v.douyin.com/STyCdriNVTE/",
+    "id": "7690891054883936866",
+    "html_size": 32453,
+    "alias_urls": [
+      "https://v.douyin.com/STyCdriNVTE/",
+      "https://v.douyin.com/VCjPqGxai_c/"
+    ]
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

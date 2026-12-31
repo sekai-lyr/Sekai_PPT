@@ -1,0 +1,98 @@
+{
+  "number": 16,
+  "id": "ppt-stepped-gradient",
+  "name": "层级渐变",
+  "title": "时间的手艺",
+  "english": "MADE WITH PATIENCE",
+  "mode": "gradient",
+  "accent": "AC6638",
+  "images": [
+    "assets/dunes.jpg",
+    "assets/woodland.jpg",
+    "assets/mountain.jpg",
+    "assets/road.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "时间的手艺",
+      "body": "一份关于材料、劳动与耐心的视觉随笔。分层色幕连接文字与影像，保留真实的质感。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "从材料开始",
+      "body": "木、土、石与纤维都有自己的性格。先理解材料，再决定如何使用它。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "手感与判断",
+      "body": "许多细微判断来自长期练习。触摸、观察与调整，让经验逐渐变得准确。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "工具留下的痕迹",
+      "body": "切削、打磨与编织形成不同纹理。痕迹记录动作，也记录材料对动作的回应。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "慢下来，才看得清",
+      "body": "复杂过程需要耐心。把注意力放在当前一步，让细节获得应有的时间。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "重复中的变化",
+      "body": "重复不是机械复制。每一次调整力度、角度与节奏，都会改变最后的结果。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "颜色来自土地",
+      "body": "从原材料与环境中提取主色。温暖的土色连接作品、空间与人的感受。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "让缺陷成为线索",
+      "body": "不急着掩盖每一处不规则。先判断它影响功能，还是记录了独特的过程。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "传统与新的工具",
+      "body": "理解方法背后的原则，再选择适合的工具。延续精神，不必停留在形式。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "记录一件作品的诞生",
+      "body": "保存原料、关键步骤与最终状态。过程照片让观众理解劳动的具体价值。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "把耐心带回生活",
+      "body": "认真修补一件物品，完成一次小制作。手艺提醒我们，时间可以被用来创造。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "愿认真，留下温度",
+      "body": "好的作品不仅被观看，也被触摸、使用与记住。向耐心与劳动致意。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "层级渐变",
+    "short_url": "https://v.douyin.com/J6Mz6kJ7SYA/",
+    "id": "7694098438209112936",
+    "html_size": 32523
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

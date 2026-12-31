@@ -1,0 +1,23 @@
+{
+  "effect": "layers",
+  "video": "F:\\Sekai_PPT\\DY_Motion_Library\\12_层次镂空\\预览.mp4",
+  "sample_seconds": [
+    0.15,
+    1.5,
+    3.0,
+    5.65
+  ],
+  "mean_rgb_frame_changes": [
+    1.974522890946502,
+    2.523410815329218,
+    1.5592653677983541
+  ],
+  "frames_extracted": true,
+  "human_visual_reviewed": false,
+  "content_pages": 12,
+  "total_slides": 12,
+  "agent_visual_reviewed": true,
+  "review_scope": "PowerPoint 实播关键帧与版式截图抽查；不等同每帧人工评审",
+  "reviewer": "Codex",
+  "pptx_sha256": "b9d0a1bcca162af6fef3c6b3273c5343db5808e505bfc1df02dd7d5d1021f681"
+}

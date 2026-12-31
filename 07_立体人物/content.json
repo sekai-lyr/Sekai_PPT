@@ -1,0 +1,97 @@
+{
+  "number": 7,
+  "id": "ppt-portrait-stage",
+  "name": "立体人物",
+  "title": "远征者档案",
+  "english": "PEOPLE BEYOND LIMITS",
+  "mode": "portrait",
+  "accent": "E3AC68",
+  "images": [
+    "assets/earth.jpg",
+    "assets/stars.jpg",
+    "assets/alpine.jpg"
+  ],
+  "hero": "assets/astronaut-online-full.png",
+  "slides": [
+    {
+      "title": "远征者档案",
+      "body": "原创虚构探索团队的视觉介绍。人物从平面档案站起，呈现每个人与任务的联系。",
+      "label": "01",
+      "layout": "cover"
+    },
+    {
+      "title": "一支队伍，一个方向",
+      "body": "探索需要不同能力共同工作。清晰的分工，让个人专长转化为团队成果。",
+      "label": "02",
+      "layout": "statement"
+    },
+    {
+      "title": "林澈：任务观察员",
+      "body": "负责整理现场信息，辨认环境变化。她习惯先观察，再提出一个值得追问的问题。",
+      "label": "03",
+      "layout": "cards"
+    },
+    {
+      "title": "观察员的工作方法",
+      "body": "将现场记录分为事实、推测与待验证事项。保持三者清晰，有助于团队做出可靠判断。",
+      "label": "04",
+      "layout": "editorial"
+    },
+    {
+      "title": "周岚：系统协调员",
+      "body": "负责连接设备、任务与成员。她关注交接细节，让复杂流程能够稳定运行。",
+      "label": "05",
+      "layout": "timeline"
+    },
+    {
+      "title": "协调员的关键清单",
+      "body": "检查接口，确认责任，记录状态。每一次明确交接，都能减少下一环节的不确定性。",
+      "label": "06",
+      "layout": "editorial"
+    },
+    {
+      "title": "顾遥：影像记录员",
+      "body": "负责保存过程与发现。她用远景建立环境，用细节留下证据，用叙事连接两者。",
+      "label": "07",
+      "layout": "statement"
+    },
+    {
+      "title": "记录员的叙事原则",
+      "body": "一段记录需要背景、变化与结果。视觉表达应帮助理解，而不掩盖事实本身。",
+      "label": "08",
+      "layout": "cards"
+    },
+    {
+      "title": "共同决策的时刻",
+      "body": "面对新的线索，团队先共享观察，再提出备选方案。不同意见可以成为更好判断的材料。",
+      "label": "09",
+      "layout": "editorial"
+    },
+    {
+      "title": "从个人到协作",
+      "body": "明确谁提供信息、谁执行行动、谁负责复核。协作不是重复工作，而是让工作彼此衔接。",
+      "label": "10",
+      "layout": "timeline"
+    },
+    {
+      "title": "下一次远征",
+      "body": "完成装备检查，确认任务边界，预留回撤条件。准备充分，才能把注意力交给未知。",
+      "label": "11",
+      "layout": "editorial"
+    },
+    {
+      "title": "向未知，认真出发",
+      "body": "勇气来自好奇，也来自准备。愿每一次探索，都让我们更理解世界与彼此。",
+      "label": "12",
+      "layout": "closing"
+    }
+  ],
+  "seconds": 1.15,
+  "source": {
+    "title": "立体人物",
+    "short_url": "https://v.douyin.com/yUEDNaKYX2o/",
+    "id": "7693761557864512354",
+    "html_size": 32523
+  },
+  "example_notice": "原创示例内容；人物与项目为虚构，不代表真实经历或统计。"
+}

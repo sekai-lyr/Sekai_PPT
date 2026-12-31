@@ -1,0 +1,23 @@
+{
+  "effect": "triangle",
+  "video": "F:\\Sekai_PPT\\DY_Motion_Library\\13_三角镂空\\预览.mp4",
+  "sample_seconds": [
+    0.15,
+    1.5,
+    3.0,
+    5.65
+  ],
+  "mean_rgb_frame_changes": [
+    3.4472550154320984,
+    4.327778420781893,
+    3.043936953446502
+  ],
+  "frames_extracted": true,
+  "human_visual_reviewed": false,
+  "content_pages": 12,
+  "total_slides": 12,
+  "agent_visual_reviewed": true,
+  "review_scope": "PowerPoint 实播关键帧与版式截图抽查；不等同每帧人工评审",
+  "reviewer": "Codex",
+  "pptx_sha256": "2773bb46bf8d8481289b60d2a2ddc1e687e4a58d26f908bd6b2f4a92b3875c27"
+}

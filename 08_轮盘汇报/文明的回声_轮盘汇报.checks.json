@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\08_轮盘汇报\\文明的回声_轮盘汇报.pptx",
+  "effect": "wheel",
+  "content_pages": 12,
+  "slides": 12,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": true,
+  "opening_resolution": "1920x1080",
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "89aef7769bd596358d03ae698a550137a4b78b6728a44f48588a91f01e4131d2"
+}

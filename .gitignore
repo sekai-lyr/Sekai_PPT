@@ -1,0 +1,18 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+*.log
+
+# Plugin installer bundles, portable zips & heavy preview videos
+插件安装包/
+**/便携包.zip
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mov

@@ -1,0 +1,14 @@
+{
+  "output": "F:\\Sekai_PPT\\DY_Motion_Library\\16_层级渐变\\时间的手艺_层级渐变.pptx",
+  "effect": "gradient",
+  "content_pages": 12,
+  "slides": 12,
+  "text_verified": true,
+  "package_verified": true,
+  "embedded_opening_video": false,
+  "opening_resolution": null,
+  "playback_verified": true,
+  "renderer": "Microsoft PowerPoint",
+  "verification_scope": "全页静态导出和溢出检查；实际导出视频关键帧抽查",
+  "pptx_sha256": "430131d5e6b8473c6193980b44c80e4b70ae2c185d3804a1be5cb3d9607d43f2"
+}
