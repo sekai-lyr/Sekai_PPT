@@ -1,31 +1,76 @@
-# PPT 动效模板库
+<div align="center">
 
-17 套模板，每套 12 页独立正文，共 204 页正文；动画准备页另计。包括既有 1–6 套更新，以及 12 条新链接去重后的 11 套。两条“层次镂空”对应同一原作，来源均保留。
+# 📊 Sekai_PPT · 17 套创意动效 PPT 模板与代码生成库
 
-背景与人物使用网络素材；参考图为实际 PPT 成品截图，预览为 Microsoft PowerPoint 实际导出。示例文案为原创虚构，不将素材人物当作示例履历当事人。素材来源随各套保存。
+**17 套独立动效 PPT 模板 · 204 页高质量正文 · Python 自动化构建 + PowerPoint 原生 Morph 平滑切换**
 
-最快用法：先看预览，直接使用 PPTX。需要换内容时，把对应便携包解压并交给能运行代码的 Agent，发送包内“快速调用.txt”，修改 content.json 后运行 build.py。无需重读教程或重新编写动画。
+[![Stars](https://img.shields.io/github/stars/sekai-lyr/Sekai_PPT?style=for-the-badge&logo=github&color=f59e0b)](https://github.com/sekai-lyr/Sekai_PPT/stargazers)
+[![Templates](https://img.shields.io/badge/动效模板-17%20Sets%20(204%20Slides)-10b981?style=for-the-badge)](#-17-套动效模板总览)
+[![Builder](https://img.shields.io/badge/Build-Python%20%2B%20Morph%20PPTX-6366f1?style=for-the-badge)](#-快速定制与重建)
 
-跨模型一致性依靠同一脚本、素材、参数、字体和播放器；纯聊天模型无法仅凭提示词保证产出文件。原生 Morph 与 1080p 内嵌视频混合使用，正文文本可编辑，视频内文字改动需重建。WPS、网页与移动端未做等效性验证。
+</div>
 
-已检查正文保留、PPTX 结构、全页静态导出、字体高度溢出和实播关键帧。视觉为参考效果的延展，未作“审美必然高于原作”的客观认证。
+---
 
-| 编号 | 模板 | 示例主题 | 正文 / 总页数 | 文件 |
-|---|---|---|---|---|
-| 01 | [圆环平滑](file:///F:/Sekai_PPT/DY_Motion_Library/01_%E5%9C%86%E7%8E%AF%E5%B9%B3%E6%BB%91/%E7%8E%AF%E6%B8%B8%E5%B1%B1%E6%B5%B7_%E5%9C%86%E7%8E%AF%E5%B9%B3%E6%BB%91.pptx) | 环游山海 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/01_%E5%9C%86%E7%8E%AF%E5%B9%B3%E6%BB%91/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/01_%E5%9C%86%E7%8E%AF%E5%B9%B3%E6%BB%91/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 02 | [圆环穿梭](file:///F:/Sekai_PPT/DY_Motion_Library/02_%E5%9C%86%E7%8E%AF%E7%A9%BF%E6%A2%AD/%E8%B6%8A%E8%BF%87%E5%9C%B0%E5%B9%B3%E7%BA%BF_%E5%9C%86%E7%8E%AF%E7%A9%BF%E6%A2%AD.pptx) | 越过地平线 | 12 / 13 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/02_%E5%9C%86%E7%8E%AF%E7%A9%BF%E6%A2%AD/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/02_%E5%9C%86%E7%8E%AF%E7%A9%BF%E6%A2%AD/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 03 | [泪滴镂空](file:///F:/Sekai_PPT/DY_Motion_Library/03_%E6%B3%AA%E6%BB%B4%E9%95%82%E7%A9%BA/%E6%A3%AE%E5%B1%BF%E4%B9%8B%E9%97%B4_%E6%B3%AA%E6%BB%B4%E9%95%82%E7%A9%BA.pptx) | 森屿之间 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/03_%E6%B3%AA%E6%BB%B4%E9%95%82%E7%A9%BA/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/03_%E6%B3%AA%E6%BB%B4%E9%95%82%E7%A9%BA/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 04 | [花影致谢](file:///F:/Sekai_PPT/DY_Motion_Library/04_%E8%8A%B1%E5%BD%B1%E8%87%B4%E8%B0%A2/%E8%8A%B1%E5%BC%80%E6%9C%89%E6%97%B6_%E8%8A%B1%E5%BD%B1%E8%87%B4%E8%B0%A2.pptx) | 花开有时 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/04_%E8%8A%B1%E5%BD%B1%E8%87%B4%E8%B0%A2/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/04_%E8%8A%B1%E5%BD%B1%E8%87%B4%E8%B0%A2/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 05 | [裂字开幕](file:///F:/Sekai_PPT/DY_Motion_Library/05_%E8%A3%82%E5%AD%97%E5%BC%80%E5%B9%95/%E6%9C%AA%E6%9D%A5%E5%B7%B2%E5%90%AF_%E8%A3%82%E5%AD%97%E5%BC%80%E5%B9%95.pptx) | 未来已启 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/05_%E8%A3%82%E5%AD%97%E5%BC%80%E5%B9%95/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/05_%E8%A3%82%E5%AD%97%E5%BC%80%E5%B9%95/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 06 | [菱镜穿梭](file:///F:/Sekai_PPT/DY_Motion_Library/06_%E8%8F%B1%E9%95%9C%E7%A9%BF%E6%A2%AD/%E5%90%91%E5%85%89%E7%94%9F%E9%95%BF_%E8%8F%B1%E9%95%9C%E7%A9%BF%E6%A2%AD.pptx) | 向光生长 | 12 / 13 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/06_%E8%8F%B1%E9%95%9C%E7%A9%BF%E6%A2%AD/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/06_%E8%8F%B1%E9%95%9C%E7%A9%BF%E6%A2%AD/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 07 | [立体人物](file:///F:/Sekai_PPT/DY_Motion_Library/07_%E7%AB%8B%E4%BD%93%E4%BA%BA%E7%89%A9/%E8%BF%9C%E5%BE%81%E8%80%85%E6%A1%A3%E6%A1%88_%E7%AB%8B%E4%BD%93%E4%BA%BA%E7%89%A9.pptx) | 远征者档案 | 12 / 16 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/07_%E7%AB%8B%E4%BD%93%E4%BA%BA%E7%89%A9/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/07_%E7%AB%8B%E4%BD%93%E4%BA%BA%E7%89%A9/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 08 | [轮盘汇报](file:///F:/Sekai_PPT/DY_Motion_Library/08_%E8%BD%AE%E7%9B%98%E6%B1%87%E6%8A%A5/%E6%96%87%E6%98%8E%E7%9A%84%E5%9B%9E%E5%A3%B0_%E8%BD%AE%E7%9B%98%E6%B1%87%E6%8A%A5.pptx) | 文明的回声 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/08_%E8%BD%AE%E7%9B%98%E6%B1%87%E6%8A%A5/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/08_%E8%BD%AE%E7%9B%98%E6%B1%87%E6%8A%A5/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 09 | [山海逐光](file:///F:/Sekai_PPT/DY_Motion_Library/09_%E5%B1%B1%E6%B5%B7%E9%80%90%E5%85%89/%E5%85%B1%E8%B5%B4%E6%96%B0%E5%BE%81%E7%A8%8B_%E5%B1%B1%E6%B5%B7%E9%80%90%E5%85%89.pptx) | 共赴新征程 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/09_%E5%B1%B1%E6%B5%B7%E9%80%90%E5%85%89/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/09_%E5%B1%B1%E6%B5%B7%E9%80%90%E5%85%89/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 10 | [摇摆灯光](file:///F:/Sekai_PPT/DY_Motion_Library/10_%E6%91%87%E6%91%86%E7%81%AF%E5%85%89/%E8%AE%A9%E6%83%B3%E6%B3%95%E5%8F%91%E5%85%89_%E6%91%87%E6%91%86%E7%81%AF%E5%85%89.pptx) | 让想法发光 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/10_%E6%91%87%E6%91%86%E7%81%AF%E5%85%89/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/10_%E6%91%87%E6%91%86%E7%81%AF%E5%85%89/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 11 | [曲幕镂空](file:///F:/Sekai_PPT/DY_Motion_Library/11_%E6%9B%B2%E5%B9%95%E9%95%82%E7%A9%BA/%E6%B5%B7%E5%B2%B8%E7%95%99%E7%99%BD_%E6%9B%B2%E5%B9%95%E9%95%82%E7%A9%BA.pptx) | 海岸留白 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/11_%E6%9B%B2%E5%B9%95%E9%95%82%E7%A9%BA/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/11_%E6%9B%B2%E5%B9%95%E9%95%82%E7%A9%BA/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 12 | [层次镂空](file:///F:/Sekai_PPT/DY_Motion_Library/12_%E5%B1%82%E6%AC%A1%E9%95%82%E7%A9%BA/%E9%87%91%E8%89%B2%E5%B1%B1%E8%B0%B7_%E5%B1%82%E6%AC%A1%E9%95%82%E7%A9%BA.pptx) | 金色山谷 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/12_%E5%B1%82%E6%AC%A1%E9%95%82%E7%A9%BA/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/12_%E5%B1%82%E6%AC%A1%E9%95%82%E7%A9%BA/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 13 | [三角镂空](file:///F:/Sekai_PPT/DY_Motion_Library/13_%E4%B8%89%E8%A7%92%E9%95%82%E7%A9%BA/%E6%98%9F%E5%A4%9C%E8%BE%B9%E7%95%8C_%E4%B8%89%E8%A7%92%E9%95%82%E7%A9%BA.pptx) | 星夜边界 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/13_%E4%B8%89%E8%A7%92%E9%95%82%E7%A9%BA/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/13_%E4%B8%89%E8%A7%92%E9%95%82%E7%A9%BA/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 14 | [人物破框](file:///F:/Sekai_PPT/DY_Motion_Library/14_%E4%BA%BA%E7%89%A9%E7%A0%B4%E6%A1%86/%E9%80%A0%E6%A2%A6%E7%9A%84%E4%BA%BA_%E4%BA%BA%E7%89%A9%E7%A0%B4%E6%A1%86.pptx) | 造梦的人 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/14_%E4%BA%BA%E7%89%A9%E7%A0%B4%E6%A1%86/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/14_%E4%BA%BA%E7%89%A9%E7%A0%B4%E6%A1%86/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 15 | [弧幕轮播](file:///F:/Sekai_PPT/DY_Motion_Library/15_%E5%BC%A7%E5%B9%95%E8%BD%AE%E6%92%AD/%E9%9D%92%E6%98%A5%E5%9C%A8%E5%9C%BA_%E5%BC%A7%E5%B9%95%E8%BD%AE%E6%92%AD.pptx) | 青春在场 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/15_%E5%BC%A7%E5%B9%95%E8%BD%AE%E6%92%AD/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/15_%E5%BC%A7%E5%B9%95%E8%BD%AE%E6%92%AD/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 16 | [层级渐变](file:///F:/Sekai_PPT/DY_Motion_Library/16_%E5%B1%82%E7%BA%A7%E6%B8%90%E5%8F%98/%E6%97%B6%E9%97%B4%E7%9A%84%E6%89%8B%E8%89%BA_%E5%B1%82%E7%BA%A7%E6%B8%90%E5%8F%98.pptx) | 时间的手艺 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/16_%E5%B1%82%E7%BA%A7%E6%B8%90%E5%8F%98/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/16_%E5%B1%82%E7%BA%A7%E6%B8%90%E5%8F%98/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
-| 17 | [漫画竞选](file:///F:/Sekai_PPT/DY_Motion_Library/17_%E6%BC%AB%E7%94%BB%E7%AB%9E%E9%80%89/%E6%8A%8A%E7%83%AD%E7%88%B1%E5%8F%98%E6%88%90%E8%A1%8C%E5%8A%A8_%E6%BC%AB%E7%94%BB%E7%AB%9E%E9%80%89.pptx) | 把热爱变成行动 | 12 / 12 | [预览](file:///F:/Sekai_PPT/DY_Motion_Library/17_%E6%BC%AB%E7%94%BB%E7%AB%9E%E9%80%89/%E9%A2%84%E8%A7%88.mp4) · [便携包](file:///F:/Sekai_PPT/DY_Motion_Library/17_%E6%BC%AB%E7%94%BB%E7%AB%9E%E9%80%89/%E4%BE%BF%E6%90%BA%E5%8C%85.zip) |
+## 🖼️ 精选模板实拍预览
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="01_圆环平滑/"><img src="01_圆环平滑/slides/motion-0.jpg" width="280" alt="01 圆环平滑" /><br /><strong>01 · 圆环平滑（环游山海）</strong></a></td>
+    <td align="center" width="33%"><a href="02_圆环穿梭/"><img src="02_圆环穿梭/slides/motion-0.jpg" width="280" alt="02 圆环穿梭" /><br /><strong>02 · 圆环穿梭（越过地平线）</strong></a></td>
+    <td align="center" width="33%"><a href="03_泪滴镂空/"><img src="03_泪滴镂空/slides/motion-0.jpg" width="280" alt="03 泪滴镂空" /><br /><strong>03 · 泪滴镂空（森屿之间）</strong></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="04_花影致谢/"><img src="04_花影致谢/slides/motion-0.jpg" width="280" alt="04 花影致谢" /><br /><strong>04 · 花影致谢（花开有时）</strong></a></td>
+    <td align="center" width="33%"><a href="05_裂字开幕/"><img src="05_裂字开幕/slides/motion-0.jpg" width="280" alt="05 裂字开幕" /><br /><strong>05 · 裂字开幕（未来已启）</strong></a></td>
+    <td align="center" width="33%"><a href="06_菱镜穿梭/"><img src="06_菱镜穿梭/slides/motion-0.jpg" width="280" alt="06 菱镜穿梭" /><br /><strong>06 · 菱镜穿梭（向光生长）</strong></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="07_立体人物/"><img src="07_立体人物/slides/motion-0.jpg" width="280" alt="07 立体人物" /><br /><strong>07 · 立体人物（远征者档案）</strong></a></td>
+    <td align="center" width="33%"><a href="08_轮盘汇报/"><img src="08_轮盘汇报/slides/motion-0.jpg" width="280" alt="08 轮盘汇报" /><br /><strong>08 · 轮盘汇报（文明的回声）</strong></a></td>
+    <td align="center" width="33%"><a href="09_山海逐光/"><img src="09_山海逐光/slides/motion-0.jpg" width="280" alt="09 山海逐光" /><br /><strong>09 · 山海逐光（共赴新征程）</strong></a></td>
+  </tr>
+</table>
+
+---
+
+## ✨ 17 套动效模板总览
+
+每套目录均包含 **成品 `.pptx`**、**JSON 文案配置**、**`build.py` 生成脚本**、**`verify.ps1` 结构与溢出校验脚本** 及 **`slides/` 全页渲染图**；正文文本可直接在 PowerPoint 中编辑，换内容后运行 `build.py` 即可一键重建。
+
+| 编号 | 动效模板目录 | 示例主题 | 正文 / 总页数 | 成品文件 |
+|---:|---|---|---:|---|
+| 01 | [01_圆环平滑](01_圆环平滑/) | 环游山海 | 12 / 12 | [环游山海_圆环平滑.pptx](01_圆环平滑/环游山海_圆环平滑.pptx) |
+| 02 | [02_圆环穿梭](02_圆环穿梭/) | 越过地平线 | 12 / 13 | [越过地平线_圆环穿梭.pptx](02_圆环穿梭/越过地平线_圆环穿梭.pptx) |
+| 03 | [03_泪滴镂空](03_泪滴镂空/) | 森屿之间 | 12 / 12 | [森屿之间_泪滴镂空.pptx](03_泪滴镂空/森屿之间_泪滴镂空.pptx) |
+| 04 | [04_花影致谢](04_花影致谢/) | 花开有时 | 12 / 12 | [花开有时_花影致谢.pptx](04_花影致谢/花开有时_花影致谢.pptx) |
+| 05 | [05_裂字开幕](05_裂字开幕/) | 未来已启 | 12 / 12 | [未来已启_裂字开幕.pptx](05_裂字开幕/未来已启_裂字开幕.pptx) |
+| 06 | [06_菱镜穿梭](06_菱镜穿梭/) | 向光生长 | 12 / 13 | [向光生长_菱镜穿梭.pptx](06_菱镜穿梭/向光生长_菱镜穿梭.pptx) |
+| 07 | [07_立体人物](07_立体人物/) | 远征者档案 | 12 / 16 | [远征者档案_立体人物.pptx](07_立体人物/远征者档案_立体人物.pptx) |
+| 08 | [08_轮盘汇报](08_轮盘汇报/) | 文明的回声 | 12 / 12 | [文明的回声_轮盘汇报.pptx](08_轮盘汇报/文明的回声_轮盘汇报.pptx) |
+| 09 | [09_山海逐光](09_山海逐光/) | 共赴新征程 | 12 / 12 | [共赴新征程_山海逐光.pptx](09_山海逐光/共赴新征程_山海逐光.pptx) |
+| 10 | [10_摇摆灯光](10_摇摆灯光/) | 让想法发光 | 12 / 12 | [让想法发光_摇摆灯光.pptx](10_摇摆灯光/让想法发光_摇摆灯光.pptx) |
+| 11 | [11_曲幕镂空](11_曲幕镂空/) | 海岸留白 | 12 / 12 | [海岸留白_曲幕镂空.pptx](11_曲幕镂空/海岸留白_曲幕镂空.pptx) |
+| 12 | [12_层次镂空](12_层次镂空/) | 金色山谷 | 12 / 12 | [金色山谷_层次镂空.pptx](12_层次镂空/金色山谷_层次镂空.pptx) |
+| 13 | [13_三角镂空](13_三角镂空/) | 星夜边界 | 12 / 12 | [星夜边界_三角镂空.pptx](13_三角镂空/星夜边界_三角镂空.pptx) |
+| 14 | [14_人物破框](14_人物破框/) | 造梦的人 | 12 / 12 | [造梦的人_人物破框.pptx](14_人物破框/造梦的人_人物破框.pptx) |
+| 15 | [15_弧幕轮播](15_弧幕轮播/) | 青春在场 | 12 / 12 | [青春在场_弧幕轮播.pptx](15_弧幕轮播/青春在场_弧幕轮播.pptx) |
+| 16 | [16_层级渐变](16_层级渐变/) | 时间的手艺 | 12 / 12 | [时间的手艺_层级渐变.pptx](16_层级渐变/时间的手艺_层级渐变.pptx) |
+| 17 | [17_漫画竞选](17_漫画竞选/) | 把热爱变成行动 | 12 / 12 | [把热爱变成行动_漫画竞选.pptx](17_漫画竞选/把热爱变成行动_漫画竞选.pptx) |
+
+---
+
+## 🚀 快速定制与重建
+
+```powershell
+# 1. 打开可视化模板导航页
+start index.html
+
+# 2. 修改任意模板文案并一键重新生成 PPTX（以 01_圆环平滑 为例）
+cd 01_圆环平滑
+# 编辑 content.json 后运行：
+python build.py
+powershell -ExecutionPolicy Bypass -File .\verify.ps1
+```
+
+> **质量校验说明**：每套模板均经过 PPTX 结构检查、全页静态导出、字体高度防溢出与实播关键帧核验。推荐使用 **Microsoft PowerPoint 2019 / Microsoft 365** 播放以获得原生平滑切换（Morph）效果。
